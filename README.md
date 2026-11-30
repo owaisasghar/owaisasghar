@@ -9,6 +9,7 @@ AI engineer working on **computer vision, edge AI and LLM applications**. I buil
 | Project | What it does | Result |
 |---|---|---|
 | [Language-guided multi-camera perception](https://github.com/owaisasghar/language-guided-edge-perception) | Search a camera network in plain language ("find all white SUVs"): open-vocabulary detection, per-camera tracking, cross-camera identity linking | 8 × 1080p streams at 10 FPS on one 8 GB laptop GPU; cross-camera IDF1 0.141 → 0.240 |
+| [Edge detector benchmark](https://github.com/owaisasghar/edge-detector-benchmark) | Latency, power and accuracy of the RF-DETR aerial detector across ONNX Runtime and TensorRT, CPU to GPU | TensorRT FP16: 3.3 ms / 298 FPS on a laptop GPU, 3.7× faster than CUDA FP32 |
 | [Aerial vehicle detection, tracking and speed](https://github.com/owaisasghar/aerial-vehicle-detection-rfdetr) | RF-DETR fine-tuned on 28k drone images, sliced inference, ByteTrack, calibrated km/h | mAP@50 91.8% on a held-out test set |
 | [UAV crowd counting and tracking](https://github.com/owaisasghar/uav-crowd-counting) | P2PNet vs UAV-Dot under the official DroneCrowd protocol, with multi-person tracking | 3.9× faster at equal F1; unique-person count error 32% → 10% |
 | [SparseSwin reproduction](https://github.com/owaisasghar/SparseSwin) | Sparse vision transformer (Neurocomputing 2024) reproduced in PyTorch, extended to COCO | 96.3% CIFAR-10 (paper 97.4%) |
